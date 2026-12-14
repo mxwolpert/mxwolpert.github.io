@@ -18,16 +18,16 @@ zh:
     description: 吴晓麦的个人学术主页
   menu:
     main:
-    - name: 关于我
+    - name: 个人简介
       url: '#about'
       weight: 10
-    - name: 研究
+    - name: 研究方向
       url: '#research'
       weight: 20
     - name: 代表性论文
       url: '#publications'
       weight: 30
-    - name: 教育与研究经历
+    - name: 工作与教育经历
       url: '#education'
       weight: 40
     - name: 简历

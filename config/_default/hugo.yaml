@@ -43,7 +43,7 @@ pagination:
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
+ignoreFiles: ["(^|/)(publications|authors)/", "(^|/)(experience|README|apa_citations_markdown|homepage_publications_block)[.]md$", ".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
 disableAliases: true
 outputs:
   home: [HTML, RSS, headers, redirects, backlinks]
@@ -66,3 +66,4 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+disableKinds: [taxonomy, term]

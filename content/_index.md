@@ -10,6 +10,7 @@ sections:
     content:
       title: "Max Wolpert | <span lang=\"zh-Hans\" style=\"white-space: nowrap;\">吴晓麦</span>"
       text: |
+        Qiushi Postdoctoral Fellow<br>School of Literature, Zhejiang University<br>
         <a href="https://orcid.org/0000-0001-5312-710X">ORCID</a> · <a href="https://scholar.google.com/citations?user=CUE_MJkAAAAJ">Google Scholar</a>
       primary_action:
         text: Download English CV
@@ -21,7 +22,7 @@ sections:
         style: solid
       media:
         type: image
-        src: avatar.jpg
+        src: portrait-enhanced.png
         alt: picture of Max Wolpert
     design:
       layout: split-right
@@ -34,13 +35,17 @@ sections:
     content:
       title: About me
       text: |
-        I am a language sciences researcher and a Qiushi Postdoctoral Fellow at Zhejiang University. I study how people understand and produce language in real time. Much of my work focuses on Mandarin Chinese, while also asking how second language learning, multilingual experience, and crosslinguistic variation shape real-time processing.
+        I am a language sciences researcher and a Qiushi Postdoctoral Fellow in the School of Literature at Zhejiang University. I study how people understand and produce language in real time. Much of my work focuses on Mandarin Chinese. I also examine how second language learning, multilingual experience, and differences across languages shape processing.
 
-        My research asks how the mind builds sentence structure in real time, rapidly combining syntactic constraints, semantic plausibility, and prosody. These cues are weighted differently across languages and may also be used differently by native speakers, second language learners, and bilinguals. I use EEG, behavioral experiments, and acoustic analysis to study how language experience shapes these processes in comprehension and production. I am especially interested in what unfolds at the millisecond level during incremental sentence processing. As one of the most complex feats of human cognition, language can teach us how the brain uses structure, manages multiple levels of information, and adapts through learning.
+        How do we build sentence structure as we listen, read, or speak? How do we combine syntactic constraints, semantic plausibility, and prosody? The weight we give these cues can vary across languages and between native speakers, second language learners, and bilinguals. I use EEG, behavioral experiments, and acoustic analysis to investigate these questions.
 
-        I came to this work partly through my own long and humbling experience of learning and living in languages beyond my native English. My training has taken me from the US to Spain, Canada, and China, and I am committed to open and international science. 
+        I am especially interested in what happens in the brain from one millisecond to the next as a sentence unfolds. As one of the most complex feats of human cognition, language can teach us how the brain handles hierarchical structure, integrates different kinds of information, and adapts through learning.
+
+        I came to this work partly through my own long and humbling experience of learning and living in languages beyond my native English. My training has taken me from the US to Spain, Canada, and China, and I am committed to open and international science.
 
         You can contact me at **max.wolpert [at] zju [dot] edu [dot] cn**.
+
+        <figure class="lecture"><img src="/uploads/sanzijing.jpg" alt="Max Wolpert presenting a slide with lines from the Three Character Classic" width="1250" height="680" loading="lazy"><figcaption>Discussing speech rhythm in Mandarin with an example from the Three Character Classic (三字经).</figcaption></figure>
 
   - block: markdown
     id: research
@@ -49,27 +54,12 @@ sections:
     content:
       title: Research
       text: |
-        Language is not processed all at once. As we listen, read, or speak, we need to build structure and meaning from partial information.
-
-        My research asks how this process unfolds in real time. I study how people make sense of sentence structure, how learning and using more than one language change comprehension and production, and how timing in speech helps speakers organize language and coordinate with others.
+        As we listen, read, or speak, we build structure and meaning from partial information. How do we do this, and how do we coordinate our speech with others?
 
         <div class="research-grid">
-
-        <div>
-        <h4>Sentence structure</h4>
-        <p>Language is built from smaller units into larger ones, from individual sounds to words to sentences. These combinations are rule-governed and hierarchical, and languages differ in the rules for realizing these combinations. How do users of different languages encode and decode this structure in real time, especially when different sources of information point in different directions?</p>
-        </div>
-
-        <div>
-        <h4>Second language learning</h4>
-        <p>Most people have some experience learning a second language, but individuals vary dramatically in how well they can use another language for real-time comprehension and production. How much of this variation can be explained by proficiency, and where does proficiency fail as an explanation? What learning trajectories do students of a second language follow, and how should we measure their progress?</p>
-        </div>
-
-        <div>
-        <h4>Speech timing</h4>
-        <p>Human speech exhibits multiple prosodic cues, such as pauses and lengthenings, that interact with syntactic and information structure. These timing cues help speakers plan what to say and help listeners segment continuous speech. How flexible are these timing cues in individuals, and how are they used to coordinate speech interaction?</p>
-        </div>
-
+        <div><h4>Sentence structure</h4><p>Languages combine smaller units into larger ones according to rules that form hierarchical structures. Languages differ in how they express these structures. How do speakers and listeners build and interpret them as a sentence unfolds? What happens when word order, meaning, and prosody point to different interpretations?</p></div>
+        <div><h4>Second language learning</h4><p>Most people have some experience learning a second language, but individuals vary dramatically in how well they can use it for real-time comprehension and production. How much of this variation can proficiency explain, and where does it fall short? What learning trajectories do learners follow, and how should we measure their progress?</p></div>
+        <div><h4>Speech timing</h4><p>Prosodic cues such as pauses and syllable lengthening interact with syntax and information structure. They help speakers plan what to say and listeners segment continuous speech. What timing patterns do individuals prefer, how flexibly can they adapt them, and how do people use these cues to coordinate their speech?</p></div>
         </div>
 
   - block: markdown

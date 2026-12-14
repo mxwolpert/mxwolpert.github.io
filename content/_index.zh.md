@@ -43,7 +43,7 @@ sections:
 
         您可以通过以下方式联系我：**max.wolpert [at] zju [dot] edu [dot] cn**。
 
-        <figure class="lecture"><img src="/uploads/sanzijing.jpg" alt="吴晓麦在讲解《三字经》中的节奏" width="1250" height="680" loading="lazy"><figcaption>以《三字经》为例，讨论汉语的言语节奏。</figcaption></figure>
+        <figure class="lecture"><img src="/uploads/sanzijing.jpg" alt="吴晓麦在讲解《三字经》中的节奏" width="1250" height="610" loading="lazy"><figcaption>以《三字经》为例，讨论汉语的言语节奏。</figcaption></figure>
 
   - block: markdown
     id: research

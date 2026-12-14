@@ -45,7 +45,7 @@ sections:
 
         You can contact me at **max.wolpert [at] zju [dot] edu [dot] cn**.
 
-        <figure class="lecture"><img src="/uploads/sanzijing.jpg" alt="Max Wolpert presenting a slide with lines from the Three Character Classic" width="1250" height="680" loading="lazy"><figcaption>Discussing speech rhythm in Mandarin with an example from the Three Character Classic (三字经).</figcaption></figure>
+        <figure class="lecture"><img src="/uploads/sanzijing.jpg" alt="Max Wolpert presenting a slide with lines from the Three Character Classic" width="1250" height="610" loading="lazy"><figcaption>Discussing speech rhythm in Mandarin with an example from the Three Character Classic (三字经).</figcaption></figure>
 
   - block: markdown
     id: research

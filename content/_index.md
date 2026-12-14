@@ -14,7 +14,7 @@ sections:
         <a href="https://orcid.org/0000-0001-5312-710X">ORCID</a> · <a href="https://scholar.google.com/citations?user=CUE_MJkAAAAJ">Google Scholar</a>
       primary_action:
         text: Download English CV
-        url: "/uploads/Max-Wolpert-CV-en.pdf"
+        url: "/uploads/Max-Wolpert-CV-en-December-2026.pdf"
         style: solid
       secondary_action:
         text: 中文
@@ -127,5 +127,7 @@ sections:
     content:
       title: CV
       text: |
-        [English CV (PDF)](/uploads/Max-Wolpert-CV-en.pdf) · [中文简历（PDF）](/uploads/Max-Wolpert-CV-zh-CN.pdf)
+        Last updated December 2026
+
+        [English CV (PDF)](/uploads/Max-Wolpert-CV-en-December-2026.pdf) · [中文简历（PDF）](/uploads/Max-Wolpert-CV-zh-CN-December-2026.pdf)
 ---
